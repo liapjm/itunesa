@@ -18,7 +18,7 @@ jobs:
       - name: Checkout private code repo
         uses: actions/checkout@v4
         with:
-          repository: tempforjmf-creator/itunes-album
+          repository: liapjm/itunesa-priv
           token: ${{ secrets.PRIVATE_REPO_PAT }}
           path: scraper-code
 
