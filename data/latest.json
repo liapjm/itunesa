@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-23T22:00:36.190Z",
+  "generatedAt": "2026-12-23T23:00:42.302Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 10,
+  "jiminEntriesFound": 12,
   "totalNumberOneCountriesCurrent": 0,
-  "newAlbumsDetected": [],
+  "newAlbumsDetected": [
+    {
+      "title": "MUSE (WONDER ver.)",
+      "firstCountrySeen": "Vietnam",
+      "rank": 11
+    }
+  ],
   "newNumberOnes": [],
   "reEntries": [],
   "stillNumberOne": [],
@@ -16,9 +22,33 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 3,
-      "previousRank": 35,
-      "rankChange": "+32",
-      "rankDelta": 32,
+      "previousRank": 3,
+      "rankChange": "=",
+      "rankDelta": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "MUSE (WONDER ver.)",
+      "artist": "Jimin",
+      "country": "Vietnam",
+      "countryFlag": "🇻🇳",
+      "rank": 11,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Vietnam",
+      "countryFlag": "🇻🇳",
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -28,9 +58,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 35,
-      "previousRank": 32,
-      "rankChange": "-3",
-      "rankDelta": -3,
+      "previousRank": 35,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -64,9 +94,9 @@
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
       "rank": 65,
-      "previousRank": 64,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 65,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -124,9 +154,9 @@
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
       "rank": 99,
-      "previousRank": 95,
-      "rankChange": "-4",
-      "rankDelta": -4,
+      "previousRank": 99,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }

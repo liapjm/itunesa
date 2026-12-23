@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-23T22:00:36.190Z",
+  "lastRunAt": "2026-12-23T23:00:42.302Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -185,6 +185,28 @@
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-22T20:00:39.501Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
+    },
+    "muse (wonder ver.)|vietnam": {
+      "title": "MUSE (WONDER ver.)",
+      "artist": "Jimin",
+      "country": "Vietnam",
+      "lastRank": 11,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2026-12-23T23:00:42.302Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
+    },
+    "face - ep|vietnam": {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Vietnam",
+      "lastRank": 12,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2026-12-23T23:00:42.302Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null
     }
