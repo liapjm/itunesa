@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:00:36.773Z",
+  "generatedAt": "2026-12-23T03:00:38.239Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -76,9 +76,9 @@
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
       "rank": 62,
-      "previousRank": 63,
-      "rankChange": "+1",
-      "rankDelta": 1,
+      "previousRank": 62,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
