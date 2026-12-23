@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:00:35.846Z",
+  "generatedAt": "2026-12-23T06:00:36.031Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -39,10 +39,10 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 37,
+      "rank": 41,
       "previousRank": 37,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-4",
+      "rankDelta": -4,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -136,9 +136,9 @@
       "country": "Thailand",
       "countryFlag": "🇹🇭",
       "rank": 187,
-      "previousRank": 180,
-      "rankChange": "-7",
-      "rankDelta": -7,
+      "previousRank": 187,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -148,9 +148,9 @@
       "country": "Thailand",
       "countryFlag": "🇹🇭",
       "rank": 189,
-      "previousRank": 182,
-      "rankChange": "-7",
-      "rankDelta": -7,
+      "previousRank": 189,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
