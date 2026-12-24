@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:00:39.793Z",
+  "generatedAt": "2026-12-24T01:00:36.251Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -52,9 +52,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 40,
-      "previousRank": 35,
-      "rankChange": "-5",
-      "rankDelta": -5,
+      "previousRank": 40,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -135,10 +135,10 @@
       "artist": "Jimin",
       "country": "Bahrain",
       "countryFlag": "🇧🇭",
-      "rank": 98,
+      "rank": 95,
       "previousRank": 98,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "+3",
+      "rankDelta": 3,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -147,10 +147,10 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 99,
+      "rank": 100,
       "previousRank": 99,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
