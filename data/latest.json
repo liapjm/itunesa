@@ -1,15 +1,32 @@
 {
-  "generatedAt": "2026-12-24T03:00:38.678Z",
+  "generatedAt": "2026-12-24T04:00:33.698Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 12,
-  "totalNumberOneCountriesCurrent": 0,
+  "jiminEntriesFound": 14,
+  "totalNumberOneCountriesCurrent": 1,
   "newAlbumsDetected": [],
-  "newNumberOnes": [],
+  "newNumberOnes": [
+    {
+      "title": "MUSE",
+      "country": "Greece"
+    }
+  ],
   "reEntries": [],
   "stillNumberOne": [],
   "currentChart": [
+    {
+      "title": "MUSE",
+      "artist": "Jimin",
+      "country": "Greece",
+      "countryFlag": "🇬🇷",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "everHitNumberOne": true,
+      "numberOneCount": 1
+    },
     {
       "title": "MUSE",
       "artist": "Jimin",
@@ -39,10 +56,22 @@
       "artist": "Jimin",
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
-      "rank": 13,
+      "rank": 14,
       "previousRank": 13,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Greece",
+      "countryFlag": "🇬🇷",
+      "rank": 19,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -147,17 +176,19 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 100,
+      "rank": 101,
       "previousRank": 100,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
   ],
-  "lifetimeTotalsByAlbum": {},
+  "lifetimeTotalsByAlbum": {
+    "MUSE": 1
+  },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 0,
-    "uniqueAlbumsWithNumberOne": 0
+    "totalNumberOneEvents": 1,
+    "uniqueAlbumsWithNumberOne": 1
   }
 }
