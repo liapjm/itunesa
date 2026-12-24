@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:00:37.606Z",
+  "generatedAt": "2026-12-24T17:00:43.393Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -27,10 +27,10 @@
       "artist": "Jimin",
       "country": "Greece",
       "countryFlag": "🇬🇷",
-      "rank": 17,
+      "rank": 23,
       "previousRank": 17,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-6",
+      "rankDelta": -6,
       "everHitNumberOne": true,
       "numberOneCount": 1
     },
@@ -47,26 +47,14 @@
       "numberOneCount": 0
     },
     {
-      "title": "FACE - EP",
-      "artist": "Jimin",
-      "country": "Greece",
-      "countryFlag": "🇬🇷",
-      "rank": 35,
-      "previousRank": 35,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
       "title": "MUSE (WONDER ver.)",
       "artist": "Jimin",
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
       "rank": 37,
-      "previousRank": 35,
-      "rankChange": "-2",
-      "rankDelta": -2,
+      "previousRank": 37,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -76,9 +64,21 @@
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
       "rank": 39,
-      "previousRank": 37,
-      "rankChange": "-2",
-      "rankDelta": -2,
+      "previousRank": 39,
+      "rankChange": "=",
+      "rankDelta": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Greece",
+      "countryFlag": "🇬🇷",
+      "rank": 41,
+      "previousRank": 35,
+      "rankChange": "-6",
+      "rankDelta": -6,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -184,9 +184,9 @@
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
       "rank": 108,
-      "previousRank": 105,
-      "rankChange": "-3",
-      "rankDelta": -3,
+      "previousRank": 108,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
