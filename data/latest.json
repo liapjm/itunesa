@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-24T04:00:33.698Z",
+  "generatedAt": "2026-12-24T05:00:40.052Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
   "jiminEntriesFound": 14,
   "totalNumberOneCountriesCurrent": 1,
   "newAlbumsDetected": [],
-  "newNumberOnes": [
+  "newNumberOnes": [],
+  "reEntries": [],
+  "stillNumberOne": [
     {
       "title": "MUSE",
       "country": "Greece"
     }
   ],
-  "reEntries": [],
-  "stillNumberOne": [],
   "currentChart": [
     {
       "title": "MUSE",
@@ -21,9 +21,9 @@
       "country": "Greece",
       "countryFlag": "🇬🇷",
       "rank": 1,
-      "previousRank": null,
-      "rankChange": "NEW",
-      "rankDelta": null,
+      "previousRank": 1,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1
     },
@@ -57,9 +57,9 @@
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
       "rank": 14,
-      "previousRank": 13,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 14,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -69,9 +69,9 @@
       "country": "Greece",
       "countryFlag": "🇬🇷",
       "rank": 19,
-      "previousRank": null,
-      "rankChange": "NEW",
-      "rankDelta": null,
+      "previousRank": 19,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -80,10 +80,10 @@
       "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
-      "rank": 40,
+      "rank": 42,
       "previousRank": 40,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -177,9 +177,9 @@
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
       "rank": 101,
-      "previousRank": 100,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 101,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
