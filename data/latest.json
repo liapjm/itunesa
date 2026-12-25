@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:00:39.470Z",
+  "generatedAt": "2026-12-25T04:00:38.240Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -25,18 +25,6 @@
     {
       "title": "MUSE",
       "artist": "Jimin",
-      "country": "Greece",
-      "countryFlag": "🇬🇷",
-      "rank": 39,
-      "previousRank": 39,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "MUSE",
-      "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 41,
@@ -45,6 +33,18 @@
       "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
+    },
+    {
+      "title": "MUSE",
+      "artist": "Jimin",
+      "country": "Greece",
+      "countryFlag": "🇬🇷",
+      "rank": 42,
+      "previousRank": 39,
+      "rankChange": "-3",
+      "rankDelta": -3,
+      "everHitNumberOne": true,
+      "numberOneCount": 1
     },
     {
       "title": "MUSE",
@@ -75,10 +75,10 @@
       "artist": "Jimin",
       "country": "Greece",
       "countryFlag": "🇬🇷",
-      "rank": 57,
+      "rank": 60,
       "previousRank": 57,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-3",
+      "rankDelta": -3,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -183,10 +183,10 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 117,
+      "rank": 118,
       "previousRank": 117,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
