@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:00:35.974Z",
+  "generatedAt": "2026-12-26T10:00:39.184Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -109,18 +109,6 @@
     {
       "title": "FACE - EP",
       "artist": "Jimin",
-      "country": "Vietnam",
-      "countryFlag": "🇻🇳",
-      "rank": 107,
-      "previousRank": 107,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "FACE - EP",
-      "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 111,
@@ -131,14 +119,26 @@
       "numberOneCount": 0
     },
     {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Vietnam",
+      "countryFlag": "🇻🇳",
+      "rank": 114,
+      "previousRank": 107,
+      "rankChange": "-7",
+      "rankDelta": -7,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
       "title": "MUSE (WONDER ver.)",
       "artist": "Jimin",
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
-      "rank": 112,
+      "rank": 119,
       "previousRank": 112,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-7",
+      "rankDelta": -7,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -147,10 +147,10 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 141,
+      "rank": 143,
       "previousRank": 141,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
