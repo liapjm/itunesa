@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-26T16:00:38.133Z",
+  "lastRunAt": "2026-12-26T17:00:37.576Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -49,7 +49,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Kyrgyzstan",
-      "lastRank": 52,
+      "lastRank": 53,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-09-02T10:46:50.550Z",
@@ -192,7 +192,7 @@
       "title": "MUSE (WONDER ver.)",
       "artist": "Jimin",
       "country": "Vietnam",
-      "lastRank": 140,
+      "lastRank": 141,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-23T23:00:42.302Z",
@@ -203,7 +203,7 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Vietnam",
-      "lastRank": 135,
+      "lastRank": 136,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-23T23:00:42.302Z",
@@ -229,6 +229,17 @@
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-24T04:00:33.698Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
+    },
+    "face - ep|spain": {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Spain",
+      "lastRank": 43,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2026-12-26T17:00:37.576Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null
     }
