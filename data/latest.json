@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:00:41.885Z",
+  "generatedAt": "2026-12-26T15:00:40.927Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -88,9 +88,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 86,
-      "previousRank": 76,
-      "rankChange": "-10",
-      "rankDelta": -10,
+      "previousRank": 86,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -100,9 +100,9 @@
       "country": "Bahrain",
       "countryFlag": "🇧🇭",
       "rank": 98,
-      "previousRank": 97,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 98,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -124,9 +124,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 123,
-      "previousRank": 113,
-      "rankChange": "-10",
-      "rankDelta": -10,
+      "previousRank": 123,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -148,9 +148,9 @@
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
       "rank": 147,
-      "previousRank": 145,
-      "rankChange": "-2",
-      "rankDelta": -2,
+      "previousRank": 147,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
