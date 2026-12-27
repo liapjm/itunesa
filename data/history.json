@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-27T17:00:39.678Z",
+  "lastRunAt": "2026-12-27T18:00:39.660Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -159,7 +159,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Malaysia",
-      "lastRank": 184,
+      "lastRank": 188,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-22T14:11:06.818Z",
@@ -170,7 +170,7 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Philippines",
-      "lastRank": 146,
+      "lastRank": 148,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-22T20:00:39.501Z",
@@ -181,7 +181,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Philippines",
-      "lastRank": 109,
+      "lastRank": 111,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-22T20:00:39.501Z",
@@ -236,7 +236,7 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Spain",
-      "lastRank": 173,
+      "lastRank": null,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-26T17:00:37.576Z",
