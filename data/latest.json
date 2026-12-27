@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:00:37.000Z",
+  "generatedAt": "2026-12-27T05:00:38.873Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -85,24 +85,12 @@
     {
       "title": "FACE - EP",
       "artist": "Jimin",
-      "country": "Mexico",
-      "countryFlag": "🇲🇽",
-      "rank": 86,
-      "previousRank": 76,
-      "rankChange": "-10",
-      "rankDelta": -10,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "FACE - EP",
-      "artist": "Jimin",
       "country": "Spain",
       "countryFlag": "🇪🇸",
       "rank": 95,
-      "previousRank": 88,
-      "rankChange": "-7",
-      "rankDelta": -7,
+      "previousRank": 95,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -133,6 +121,18 @@
     {
       "title": "FACE - EP",
       "artist": "Jimin",
+      "country": "Mexico",
+      "countryFlag": "🇲🇽",
+      "rank": 106,
+      "previousRank": 86,
+      "rankChange": "-20",
+      "rankDelta": -20,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 136,
@@ -148,9 +148,9 @@
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
       "rank": 154,
-      "previousRank": 153,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 154,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -160,9 +160,9 @@
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
       "rank": 161,
-      "previousRank": 160,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 161,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -171,10 +171,10 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 166,
+      "rank": 167,
       "previousRank": 166,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
