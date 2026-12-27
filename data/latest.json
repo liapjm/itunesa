@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:00:39.233Z",
+  "generatedAt": "2026-12-27T01:00:39.625Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -76,9 +76,9 @@
       "country": "Spain",
       "countryFlag": "🇪🇸",
       "rank": 79,
-      "previousRank": 67,
-      "rankChange": "-12",
-      "rankDelta": -12,
+      "previousRank": 79,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -171,10 +171,10 @@
       "artist": "Jimin",
       "country": "Malaysia",
       "countryFlag": "🇲🇾",
-      "rank": 165,
+      "rank": 166,
       "previousRank": 165,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
