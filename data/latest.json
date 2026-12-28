@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:00:39.543Z",
+  "generatedAt": "2026-12-28T21:00:40.015Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -16,9 +16,9 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 25,
-      "previousRank": 20,
-      "rankChange": "-5",
-      "rankDelta": -5,
+      "previousRank": 25,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
