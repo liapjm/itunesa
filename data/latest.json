@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:00:41.112Z",
+  "generatedAt": "2026-12-28T23:00:40.923Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -16,9 +16,9 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 32,
-      "previousRank": 25,
-      "rankChange": "-7",
-      "rankDelta": -7,
+      "previousRank": 32,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -136,9 +136,9 @@
       "country": "Vietnam",
       "countryFlag": "🇻🇳",
       "rank": 200,
-      "previousRank": 191,
-      "rankChange": "-9",
-      "rankDelta": -9,
+      "previousRank": 200,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
