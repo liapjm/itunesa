@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T20:00:41.036Z",
+  "generatedAt": "2026-12-29T21:00:40.810Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 9,
+  "jiminEntriesFound": 8,
   "totalNumberOneCountriesCurrent": 0,
   "newAlbumsDetected": [],
   "newNumberOnes": [],
@@ -85,18 +85,6 @@
     {
       "title": "FACE - EP",
       "artist": "Jimin",
-      "country": "Taiwan",
-      "countryFlag": "🇹🇼",
-      "rank": 95,
-      "previousRank": 95,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "FACE - EP",
-      "artist": "Jimin",
       "country": "Bahrain",
       "countryFlag": "🇧🇭",
       "rank": 99,
@@ -112,9 +100,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 167,
-      "previousRank": 166,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 167,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
