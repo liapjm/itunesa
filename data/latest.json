@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:00:40.975Z",
+  "generatedAt": "2026-12-29T15:00:43.114Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -112,9 +112,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 163,
-      "previousRank": 158,
-      "rankChange": "-5",
-      "rankDelta": -5,
+      "previousRank": 163,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -124,9 +124,9 @@
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 200,
-      "previousRank": 195,
-      "rankChange": "-5",
-      "rankDelta": -5,
+      "previousRank": 200,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
