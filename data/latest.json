@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:00:42.311Z",
+  "generatedAt": "2026-12-30T13:00:39.562Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -64,19 +64,7 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 66,
-      "previousRank": 58,
-      "rankChange": "-8",
-      "rankDelta": -8,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "MUSE (WONDER ver.)",
-      "artist": "Jimin",
-      "country": "Germany",
-      "countryFlag": "🇩🇪",
-      "rank": 82,
-      "previousRank": 82,
+      "previousRank": 66,
       "rankChange": "=",
       "rankDelta": 0,
       "everHitNumberOne": false,
@@ -119,14 +107,26 @@
       "numberOneCount": 0
     },
     {
+      "title": "MUSE (WONDER ver.)",
+      "artist": "Jimin",
+      "country": "Germany",
+      "countryFlag": "🇩🇪",
+      "rank": 108,
+      "previousRank": 82,
+      "rankChange": "-26",
+      "rankDelta": -26,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
-      "rank": 190,
-      "previousRank": 191,
-      "rankChange": "+1",
-      "rankDelta": 1,
+      "rank": 194,
+      "previousRank": 190,
+      "rankChange": "-4",
+      "rankDelta": -4,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
