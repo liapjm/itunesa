@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-30T21:00:41.204Z",
+  "lastRunAt": "2026-12-30T22:00:40.926Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -181,7 +181,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Philippines",
-      "lastRank": 199,
+      "lastRank": null,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-22T20:00:39.501Z",
