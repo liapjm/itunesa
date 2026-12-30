@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:00:42.676Z",
+  "generatedAt": "2026-12-30T00:00:39.504Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -99,10 +99,10 @@
       "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
-      "rank": 167,
+      "rank": 170,
       "previousRank": 167,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-3",
+      "rankDelta": -3,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
