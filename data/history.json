@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-30T06:00:43.592Z",
+  "lastRunAt": "2026-12-30T07:00:36.617Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -262,6 +262,17 @@
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-27T20:00:37.801Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
+    },
+    "muse (wonder ver.)|germany": {
+      "title": "MUSE (WONDER ver.)",
+      "artist": "Jimin",
+      "country": "Germany",
+      "lastRank": 63,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2026-12-30T07:00:36.617Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null
     }
