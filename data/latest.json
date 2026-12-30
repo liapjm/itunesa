@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T17:00:39.479Z",
+  "generatedAt": "2026-12-30T18:00:42.006Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 10,
+  "jiminEntriesFound": 8,
   "totalNumberOneCountriesCurrent": 0,
   "newAlbumsDetected": [],
   "newNumberOnes": [],
@@ -59,18 +59,6 @@
       "numberOneCount": 0
     },
     {
-      "title": "FACE - EP",
-      "artist": "Jimin",
-      "country": "Taiwan",
-      "countryFlag": "🇹🇼",
-      "rank": 79,
-      "previousRank": 79,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Laos",
@@ -107,26 +95,14 @@
       "numberOneCount": 0
     },
     {
-      "title": "MUSE (WONDER ver.)",
-      "artist": "Jimin",
-      "country": "Germany",
-      "countryFlag": "🇩🇪",
-      "rank": 179,
-      "previousRank": 160,
-      "rankChange": "-19",
-      "rankDelta": -19,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Philippines",
       "countryFlag": "🇵🇭",
       "rank": 196,
-      "previousRank": 195,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 196,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
