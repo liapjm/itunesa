@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-31T03:00:41.703Z",
+  "lastRunAt": "2026-12-31T04:00:34.875Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -49,7 +49,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Kyrgyzstan",
-      "lastRank": 52,
+      "lastRank": 54,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-09-02T10:46:50.550Z",
@@ -273,6 +273,17 @@
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-30T07:00:36.617Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
+    },
+    "face - ep|netherlands": {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Netherlands",
+      "lastRank": 116,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2026-12-31T04:00:34.875Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null
     }
