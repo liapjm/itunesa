@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:00:41.601Z",
+  "generatedAt": "2026-12-31T13:00:36.512Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -99,10 +99,10 @@
       "artist": "Jimin",
       "country": "Netherlands",
       "countryFlag": "🇳🇱",
-      "rank": 149,
+      "rank": 159,
       "previousRank": 149,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-10",
+      "rankDelta": -10,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
