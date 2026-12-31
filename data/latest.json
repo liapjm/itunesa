@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:00:39.748Z",
+  "generatedAt": "2026-12-31T16:00:40.040Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -100,9 +100,9 @@
       "country": "Netherlands",
       "countryFlag": "🇳🇱",
       "rank": 171,
-      "previousRank": 159,
-      "rankChange": "-12",
-      "rankDelta": -12,
+      "previousRank": 171,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
