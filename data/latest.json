@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:00:38.725Z",
+  "generatedAt": "2026-12-31T07:00:37.974Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -28,9 +28,9 @@
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
       "rank": 55,
-      "previousRank": 54,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 55,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -100,9 +100,9 @@
       "country": "Netherlands",
       "countryFlag": "🇳🇱",
       "rank": 129,
-      "previousRank": 116,
-      "rankChange": "-13",
-      "rankDelta": -13,
+      "previousRank": 129,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
