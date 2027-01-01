@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T12:00:34.870Z",
+  "generatedAt": "2027-01-01T13:00:36.852Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 9,
+  "jiminEntriesFound": 10,
   "totalNumberOneCountriesCurrent": 1,
   "newAlbumsDetected": [],
   "newNumberOnes": [],
@@ -26,6 +26,30 @@
       "rankDelta": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Taiwan",
+      "countryFlag": "🇹🇼",
+      "rank": 22,
+      "previousRank": null,
+      "rankChange": "RE",
+      "rankDelta": null,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "MUSE",
+      "artist": "Jimin",
+      "country": "Taiwan",
+      "countryFlag": "🇹🇼",
+      "rank": 27,
+      "previousRank": null,
+      "rankChange": "RE",
+      "rankDelta": null,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
     },
     {
       "title": "MUSE",
@@ -108,18 +132,6 @@
       "previousRank": 96,
       "rankChange": "=",
       "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "FACE - EP",
-      "artist": "Jimin",
-      "country": "Mexico",
-      "countryFlag": "🇲🇽",
-      "rank": 199,
-      "previousRank": 177,
-      "rankChange": "-22",
-      "rankDelta": -22,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
