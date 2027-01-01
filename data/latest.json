@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:00:36.852Z",
+  "generatedAt": "2027-01-01T14:00:36.575Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -33,9 +33,9 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 22,
-      "previousRank": null,
-      "rankChange": "RE",
-      "rankDelta": null,
+      "previousRank": 22,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -45,9 +45,9 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 27,
-      "previousRank": null,
-      "rankChange": "RE",
-      "rankDelta": null,
+      "previousRank": 27,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
