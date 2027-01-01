@@ -1,29 +1,24 @@
 {
-  "generatedAt": "2027-01-01T15:00:42.272Z",
+  "generatedAt": "2027-01-01T16:00:37.177Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
   "jiminEntriesFound": 10,
-  "totalNumberOneCountriesCurrent": 1,
+  "totalNumberOneCountriesCurrent": 0,
   "newAlbumsDetected": [],
   "newNumberOnes": [],
   "reEntries": [],
-  "stillNumberOne": [
-    {
-      "title": "FACE - EP",
-      "country": "Bulgaria"
-    }
-  ],
+  "stillNumberOne": [],
   "currentChart": [
     {
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Bulgaria",
       "countryFlag": "🇧🇬",
-      "rank": 1,
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": true,
       "numberOneCount": 1
     },
@@ -33,9 +28,9 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 23,
-      "previousRank": 22,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 23,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -45,9 +40,9 @@
       "country": "Taiwan",
       "countryFlag": "🇹🇼",
       "rank": 31,
-      "previousRank": 27,
-      "rankChange": "-4",
-      "rankDelta": -4,
+      "previousRank": 31,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
