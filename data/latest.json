@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:00:36.236Z",
+  "generatedAt": "2027-01-01T11:00:38.270Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -117,9 +117,9 @@
       "country": "Mexico",
       "countryFlag": "🇲🇽",
       "rank": 177,
-      "previousRank": 113,
-      "rankChange": "-64",
-      "rankDelta": -64,
+      "previousRank": 177,
+      "rankChange": "=",
+      "rankDelta": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
