@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:00:36.569Z",
+  "generatedAt": "2027-01-01T08:00:36.631Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -44,10 +44,10 @@
       "artist": "Jimin",
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
-      "rank": 48,
+      "rank": 50,
       "previousRank": 48,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -70,18 +70,6 @@
       "countryFlag": "🇳🇵",
       "rank": 64,
       "previousRank": 64,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "FACE - EP",
-      "artist": "Jimin",
-      "country": "Mexico",
-      "countryFlag": "🇲🇽",
-      "rank": 73,
-      "previousRank": 73,
       "rankChange": "=",
       "rankDelta": 0,
       "everHitNumberOne": false,
@@ -120,6 +108,18 @@
       "previousRank": 96,
       "rankChange": "=",
       "rankDelta": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Mexico",
+      "countryFlag": "🇲🇽",
+      "rank": 113,
+      "previousRank": 73,
+      "rankChange": "-40",
+      "rankDelta": -40,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }

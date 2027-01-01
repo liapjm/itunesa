@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2027-01-01T07:00:36.569Z",
+  "lastRunAt": "2027-01-01T08:00:36.631Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -49,7 +49,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Kyrgyzstan",
-      "lastRank": 48,
+      "lastRank": 50,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-09-02T10:46:50.550Z",
@@ -247,7 +247,7 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Mexico",
-      "lastRank": 73,
+      "lastRank": 113,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-26T21:00:40.120Z",
