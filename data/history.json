@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2027-01-01T05:00:43.947Z",
+  "lastRunAt": "2027-01-01T06:00:38.749Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -49,7 +49,7 @@
       "title": "MUSE",
       "artist": "Jimin",
       "country": "Kyrgyzstan",
-      "lastRank": 49,
+      "lastRank": 48,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-09-02T10:46:50.550Z",
@@ -247,7 +247,7 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Mexico",
-      "lastRank": null,
+      "lastRank": 73,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-26T21:00:40.120Z",
@@ -286,10 +286,21 @@
       "firstSeenAt": "2026-12-31T04:00:34.875Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null
+    },
+    "face - ep|bulgaria": {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Bulgaria",
+      "lastRank": 1,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "firstSeenAt": "2027-01-01T06:00:38.749Z",
+      "firstNumberOneAt": "2027-01-01T06:00:38.749Z",
+      "lastNumberOneAt": "2027-01-01T06:00:38.749Z"
     }
   },
   "totals": {
-    "numberOneEvents": 1,
-    "albumsWithNumberOne": 1
+    "numberOneEvents": 2,
+    "albumsWithNumberOne": 2
   }
 }

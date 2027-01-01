@@ -1,15 +1,32 @@
 {
-  "generatedAt": "2027-01-01T05:00:43.947Z",
+  "generatedAt": "2027-01-01T06:00:38.749Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 7,
-  "totalNumberOneCountriesCurrent": 0,
+  "jiminEntriesFound": 9,
+  "totalNumberOneCountriesCurrent": 1,
   "newAlbumsDetected": [],
-  "newNumberOnes": [],
+  "newNumberOnes": [
+    {
+      "title": "FACE - EP",
+      "country": "Bulgaria"
+    }
+  ],
   "reEntries": [],
   "stillNumberOne": [],
   "currentChart": [
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Bulgaria",
+      "countryFlag": "🇧🇬",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "everHitNumberOne": true,
+      "numberOneCount": 1
+    },
     {
       "title": "MUSE",
       "artist": "Jimin",
@@ -27,10 +44,10 @@
       "artist": "Jimin",
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
-      "rank": 49,
+      "rank": 48,
       "previousRank": 49,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "+1",
+      "rankDelta": 1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -55,6 +72,18 @@
       "previousRank": 64,
       "rankChange": "=",
       "rankDelta": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Mexico",
+      "countryFlag": "🇲🇽",
+      "rank": 73,
+      "previousRank": null,
+      "rankChange": "RE",
+      "rankDelta": null,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -96,10 +125,11 @@
     }
   ],
   "lifetimeTotalsByAlbum": {
-    "MUSE": 1
+    "MUSE": 1,
+    "FACE - EP": 1
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1,
-    "uniqueAlbumsWithNumberOne": 1
+    "totalNumberOneEvents": 2,
+    "uniqueAlbumsWithNumberOne": 2
   }
 }
