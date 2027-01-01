@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:00:38.270Z",
+  "generatedAt": "2027-01-01T12:00:34.870Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -116,10 +116,10 @@
       "artist": "Jimin",
       "country": "Mexico",
       "countryFlag": "🇲🇽",
-      "rank": 177,
+      "rank": 199,
       "previousRank": 177,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-22",
+      "rankDelta": -22,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
