@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2027-01-02T13:00:35.878Z",
+  "lastRunAt": "2027-01-02T14:00:40.590Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -126,7 +126,7 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Taiwan",
-      "lastRank": 91,
+      "lastRank": null,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-02T22:54:08.684Z",
