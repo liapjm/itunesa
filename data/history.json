@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2027-01-02T05:00:39.496Z",
+  "lastRunAt": "2027-01-02T06:00:34.880Z",
   "entries": {
     "muse|singapore": {
       "title": "MUSE",
@@ -291,12 +291,34 @@
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Bulgaria",
-      "lastRank": 4,
+      "lastRank": 5,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2027-01-01T06:00:38.749Z",
       "firstNumberOneAt": "2027-01-01T06:00:38.749Z",
       "lastNumberOneAt": "2027-01-01T06:00:38.749Z"
+    },
+    "face - ep|australia": {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Australia",
+      "lastRank": 126,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2027-01-02T06:00:34.880Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
+    },
+    "muse|australia": {
+      "title": "MUSE",
+      "artist": "Jimin",
+      "country": "Australia",
+      "lastRank": 134,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "firstSeenAt": "2027-01-02T06:00:34.880Z",
+      "firstNumberOneAt": null,
+      "lastNumberOneAt": null
     }
   },
   "totals": {

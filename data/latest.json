@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T05:00:39.496Z",
+  "generatedAt": "2027-01-02T06:00:34.880Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
-  "jiminEntriesFound": 10,
+  "jiminEntriesFound": 12,
   "totalNumberOneCountriesCurrent": 0,
   "newAlbumsDetected": [],
   "newNumberOnes": [],
@@ -15,10 +15,10 @@
       "artist": "Jimin",
       "country": "Bulgaria",
       "countryFlag": "🇧🇬",
-      "rank": 4,
+      "rank": 5,
       "previousRank": 4,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "everHitNumberOne": true,
       "numberOneCount": 1
     },
@@ -127,6 +127,30 @@
       "previousRank": 96,
       "rankChange": "=",
       "rankDelta": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Australia",
+      "countryFlag": "🇦🇺",
+      "rank": 126,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "MUSE",
+      "artist": "Jimin",
+      "country": "Australia",
+      "countryFlag": "🇦🇺",
+      "rank": 134,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
