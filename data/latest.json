@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:00:34.880Z",
+  "generatedAt": "2027-01-02T07:00:38.031Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -16,23 +16,11 @@
       "country": "Bulgaria",
       "countryFlag": "🇧🇬",
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": "-1",
-      "rankDelta": -1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "FACE - EP",
-      "artist": "Jimin",
-      "country": "Taiwan",
-      "countryFlag": "🇹🇼",
-      "rank": 36,
-      "previousRank": 36,
+      "previousRank": 5,
       "rankChange": "=",
       "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
+      "everHitNumberOne": true,
+      "numberOneCount": 1
     },
     {
       "title": "MUSE",
@@ -51,10 +39,10 @@
       "artist": "Jimin",
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
-      "rank": 50,
+      "rank": 49,
       "previousRank": 50,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "+1",
+      "rankDelta": 1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -73,24 +61,24 @@
     {
       "title": "MUSE",
       "artist": "Jimin",
-      "country": "Taiwan",
-      "countryFlag": "🇹🇼",
-      "rank": 56,
-      "previousRank": 56,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "MUSE",
-      "artist": "Jimin",
       "country": "Nepal",
       "countryFlag": "🇳🇵",
       "rank": 64,
       "previousRank": 64,
       "rankChange": "=",
       "rankDelta": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
+      "title": "FACE - EP",
+      "artist": "Jimin",
+      "country": "Taiwan",
+      "countryFlag": "🇹🇼",
+      "rank": 67,
+      "previousRank": 36,
+      "rankChange": "-31",
+      "rankDelta": -31,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -119,6 +107,18 @@
       "numberOneCount": 0
     },
     {
+      "title": "MUSE",
+      "artist": "Jimin",
+      "country": "Taiwan",
+      "countryFlag": "🇹🇼",
+      "rank": 87,
+      "previousRank": 56,
+      "rankChange": "-31",
+      "rankDelta": -31,
+      "everHitNumberOne": false,
+      "numberOneCount": 0
+    },
+    {
       "title": "FACE - EP",
       "artist": "Jimin",
       "country": "Bahrain",
@@ -135,10 +135,10 @@
       "artist": "Jimin",
       "country": "Australia",
       "countryFlag": "🇦🇺",
-      "rank": 126,
-      "previousRank": null,
-      "rankChange": "NEW",
-      "rankDelta": null,
+      "rank": 105,
+      "previousRank": 126,
+      "rankChange": "+21",
+      "rankDelta": 21,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
@@ -147,10 +147,10 @@
       "artist": "Jimin",
       "country": "Australia",
       "countryFlag": "🇦🇺",
-      "rank": 134,
-      "previousRank": null,
-      "rankChange": "NEW",
-      "rankDelta": null,
+      "rank": 112,
+      "previousRank": 134,
+      "rankChange": "+22",
+      "rankDelta": 22,
       "everHitNumberOne": false,
       "numberOneCount": 0
     }
