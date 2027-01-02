@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:00:42.766Z",
+  "generatedAt": "2027-01-02T16:00:38.897Z",
   "countriesFetched": 119,
   "countriesSucceeded": 119,
   "countriesFailed": 0,
@@ -39,10 +39,10 @@
       "artist": "Jimin",
       "country": "Kyrgyzstan",
       "countryFlag": "🇰🇬",
-      "rank": 50,
+      "rank": 49,
       "previousRank": 50,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "+1",
+      "rankDelta": 1,
       "everHitNumberOne": false,
       "numberOneCount": 0
     },
